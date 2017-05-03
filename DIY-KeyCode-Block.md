@@ -7,10 +7,11 @@
 ## 部分常用的KeyCode列表
 ----------
 
-* Android KeyCode列表
-KEYCODE列表
-电话键
-
+* Android KeyCode列表  
+KEYCODE列表  
+  
+电话键  
+  
 KEYCODE_CALL	拨号键	5  
 KEYCODE_ENDCALL	挂机键	6  
 KEYCODE_HOME	按键Home	3  
@@ -26,9 +27,9 @@ KEYCODE_VOLUME_MUTE	扬声器静音键	164
 KEYCODE_VOLUME_UP	音量增加键	24  
 KEYCODE_VOLUME_DOWN	音量减小键	25  
 
-
-控制键
-
+  
+控制键  
+  
 KEYCODE_ENTER	回车键	66  
 KEYCODE_ESCAPE	ESC键	111  
 KEYCODE_DPAD_CENTER	导航键 确定键	23  
